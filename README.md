@@ -1,5 +1,7 @@
 # ASX 200 pre-open sheet
 
+**Interactive results page: https://oliviazhen.github.io/expo/**
+
 **What does last night's US session mean for this morning's ASX?**
 
 Before the ASX opens at 10 am Sydney time, the US has already traded through the night.
@@ -72,6 +74,7 @@ Try any scenario: `python 6_sheet.py --sp -3 --vix 25 --aud -1.5`
 pip install -r requirements.txt
 python pipeline.py               # runs steps 1-6; each step checks itself
 python -m pytest tests/checks.py -v   # 12 tests
+python build_site.py             # rebuilds the results page, docs/index.html
 ```
 
 Data (Investing.com) isn't included: see `data_raw/README.md`.
